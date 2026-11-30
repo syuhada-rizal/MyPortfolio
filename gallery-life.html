@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Album | Nursyuhada</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="satin-page">
+
+    <header class="navbar">
+        <a class="logo" href="index.html">HOME<span>.</span></a>
+        <nav aria-label="Main navigation">
+            <a href="about.html">About</a>
+            <a href="education.html">Education</a>
+            <a href="skills.html">Skills</a>
+            <a href="experience.html">Experience</a>
+            <a href="gallery.html" class="active">Gallery</a>
+            <a href="contact.html">Contact</a>
+
+            <div class="nav-extra">
+                <div id="live-clock" class="live-clock"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="album-page-top">
+                <a href="gallery.html" class="button-luxury back-gallery-btn">← Back to Gallery</a>
+            </div>
+
+            <p class="eyebrow">05 / GALLERY • PHOTO ALBUM</p>
+            <h2 class="section-title">Life</h2>
+            <p class="gallery-intro">Everyday moments, shared laughter and unforgettable memories with friends.</p>
+
+            <div class="collage-grid">
+                <div class="collage-item"><img src="images/life-1.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-2.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-3.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-4.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-5.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-6.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-7.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-8.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-9.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-10.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-11.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-12.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-13.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-14.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-15.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-16.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-17.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-18.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-19.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-20.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-21.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-22.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-23.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-24.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-25.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-26.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-27.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-28.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-29.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-30.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-31.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-32.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-33.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-34.jpg" alt="Life photo"></div>
+                <div class="collage-item"><img src="images/life-35.jpg" alt="Life photo"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Nursyuhada Mohd Rizal. Designed with purpose.</p>
+        <a href="gallery-life.html">Back to top ↑</a>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const searchToggle = document.getElementById('search-toggle');
+            const searchBox = document.getElementById('search-box');
+            if(searchToggle && searchBox) {
+                searchToggle.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    searchBox.classList.toggle('active');
+                });
+                document.addEventListener('click', function(e) {
+                    if(!searchBox.contains(e.target) && e.target !== searchToggle) {
+                        searchBox.classList.remove('active');
+                    }
+                });
+            }
+function updateClock() {
+    const now = new Date();
+    const options = {
+        year: 'numeric',
+        month: 'short',
+        day: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: true
+    };
+    const clockEl = document.getElementById('live-clock');
+    if (clockEl) {
+        // Tukar ke huruf besar AM / PM (contoh: 10:53:00 PM)
+        clockEl.innerText = now.toLocaleDateString('en-GB', options).toUpperCase();
+    }
+}
+            setInterval(updateClock, 1000);
+            updateClock();
+        });
+    </script>
+</body>
+</html>
