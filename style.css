@@ -29,6 +29,17 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M4 2 L20 12 L12 14 L9 22 Z' fill='%23E8DCC4' stroke='%233D131F' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E") 4 2, auto;
+}
+
+a,
+button,
+.button-luxury,
+.album-btn,
+.contact-choice-btn,
+.edu-location-link,
+.exercise-link {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26' viewBox='0 0 26 26'%3E%3Ccircle cx='13' cy='13' r='8' fill='rgba(232,220,196,0.35)' stroke='%233D131F' stroke-width='1.5'/%3E%3Ccircle cx='13' cy='13' r='3' fill='%233D131F'/%3E%3C/svg%3E") 13 13, pointer;
 }
 
 /* Jika style.css berada dalam folder MYPORTFOLIO */
